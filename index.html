@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rating a feeling: 1 to 5, 1 to 10, or words?</title>
+<meta name="description" content="1 to 5, 1 to 10, or words? What a century of studies found about putting numbers on feelings, with scales to try on yourself.">
+<meta name="theme-color" content="#ff7a29">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff7a29'/%3E%3Cpath d='M4 32V18M10 32V12M16 32V18M22 32V12M28 32V18' stroke='%230d1436' stroke-width='3'/%3E%3Ccircle cx='19' cy='7' r='4' fill='%231733c9'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="https://idvorkin-ai-tools.github.io/assets/annotate.js" defer></script>
+<script src="https://idvorkin-ai-tools.github.io/assets/analytics.js" defer></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#units">Skip to the text</a>
+<header class="bar">
+  <a class="brand" href="#top">Measuring a feeling</a>
+  <nav aria-label="Sections">
+    <a href="#steps">How many steps</a>
+    <a href="#words">Words</a>
+    <a href="#close">Close calls</a>
+    <a href="#average">Averages</a>
+    <a href="#governments">Governments</a>
+    <a href="#build">Build one</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <h1>Rating a feeling 1&nbsp;to&nbsp;10 tells you little more than 1&nbsp;to&nbsp;5</h1>
+  <p class="hero-sub">Twenty answers from one person scatter, like a tide read off a post in waves. More marks on the post don’t calm the water; asking again does.</p>
+  <div class="stage" id="stage">
+    <div class="hand" aria-hidden="true"><img src="visuals/hand.webp" width="1260" height="823" alt="" fetchpriority="high"><i></i></div>
+    <div class="strip" id="strip" aria-hidden="true"></div>
+    <div class="marks" id="marks" aria-hidden="true"></div>
+  </div>
+  <div class="choose">
+    <fieldset class="seg" id="finer"><legend>Rate it out of</legend>
+      <label><input type="radio" name="out" value="5" checked><span>5</span></label>
+      <label><input type="radio" name="out" value="10"><span>10</span></label>
+      <label><input type="radio" name="out" value="100"><span>100</span></label>
+    </fieldset>
+    <p class="say" id="scatter-say" aria-live="polite"></p>
+  </div>
+</div>
+
+<section id="yours" class="ink">
+  <div class="split">
+    <h2>Your own answers scatter too</h2>
+    <div class="prose">
+      <p>Tap an answer below. You’ll rate three small things on 1 to 5, on 1 to 10 and in words, then the same nine again, shuffled. It takes about a minute.</p>
+      <p class="ev">Nothing you enter is saved or sent. The marks at the top of the page are a model, set by how far <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2597879">229 women’s answers</a> about their lives moved in two weeks.</p>
+    </div>
+  </div>
+  <div class="try" id="try">
+    <p class="ask" id="ask" aria-live="polite"><span>How pleasant is it?</span> <strong id="thing">Rain on the window while you’re in bed</strong></p>
+    <div class="rule" id="rule" role="group" aria-label="1 is awful, 5 is lovely"></div>
+    <p class="say" id="say">1 is awful, 5 is lovely.</p>
+  </div>
+  <div class="wobble" id="wobble" hidden></div>
+</section>
+
+<section id="units" class="white">
+  <div class="split">
+    <h2>A feeling has no units, and the numbers still work</h2>
+    <div class="prose">
+      <p>The tide post stops working here. The sea’s height can be checked in metres; a life rated 7 can’t. In 1932 Rensis Likert had people pick one of <a href="https://legacy.voteview.com/pdf/Likert_1932.pdf">five answers</a>, from strongly approve to strongly disapprove, and scored them 1 to 5. Emergency rooms ask about pain <a href="https://pubmed.ncbi.nlm.nih.gov/12670856/">from 0 to 10</a>.</p>
+      <p>Two economists set one satisfaction number against a bundle of facts such as income, job, marriage and schooling, using about 700,000 answers from three countries. The number did better <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9586273/">in 9 of 12 tests</a> at predicting who would soon move house, change jobs, leave a partner or land in hospital.</p>
+      <p>How people manage this is, the authors say, <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9586273/"><q>an unsolved puzzle</q></a>.</p>
+      <p class="ev">Words <span class="sample">in this typeface</span> are a source’s own.</p>
+    </div>
+  </div>
+  <img class="thermo" src="visuals/thermo.webp" width="259" height="1118" loading="lazy" alt="An old enamel thermometer with orange liquid and dozens of fine black marks.">
+</section>
+
+<section id="steps" class="steel">
+  <div class="split">
+    <h2>Somewhere between five and ten, the gains run out</h2>
+    <div class="prose">
+      <p>In 2000, Carolyn Preston and Andrew Colman had 149 people rate a shop or restaurant on every scale from 2 steps to 11, and from 0 to 100. One to three weeks later, 129 <a href="https://www.rangevoting.org/optinumb.pdf">did it again</a>.</p>
+      <p>Two to four steps held up worst. From 5 to 11, the differences were too small to be sure of. The 0 to 100 scale did reliably worse than 8 or 9, yet people said it best let them express their feelings.</p>
+    </div>
+  </div>
+  <div class="twin" id="preston"></div>
+  <details class="numbers"><summary>The numbers behind the two charts</summary>
+    <div class="scroll" tabindex="0" role="group" aria-label="Table of results by number of steps"><table>
+      <tr><th scope="row">Steps</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>101</td></tr>
+      <tr><th scope="row">Agreement with first answers</th><td>.88</td><td>.86</td><td>.89</td><td>.91</td><td>.92</td><td>.93</td><td>.94</td><td>.94</td><td>.93</td><td>.92</td><td>.90</td></tr>
+      <tr><th scope="row">Lets me express my feelings</th><td>17.8</td><td>40.0</td><td>52.0</td><td>63.7</td><td>63.4</td><td>69.0</td><td>68.8</td><td>72.9</td><td>76.0</td><td>73.1</td><td>79.3</td></tr>
+    </table></div>
+  </details>
+  <div class="split row2">
+    <h3>Other studies put the line in different places</h3>
+    <div class="prose">
+      <dl class="verdicts">
+        <div><dt>4 to 7</dt><dd>is the best range in a <a href="https://econtent.hogrefe.com/doi/abs/10.1027/1614-2241.4.2.73">computer simulation</a> from 2008.</dd></div>
+        <div><dt>11 beats 7</dt><dd>for questions about satisfaction in a <a href="https://econpapers.repec.org/RePEc:sae:somere:v:25:y:1997:i:3:p:318-340">big American survey</a>.</dd></div>
+        <div><dt>5 beats 7 and 11</dt><dd>when people are asked how far they agree with a statement, in a <a href="https://www.upf.edu/documents/3966940/3986764/RECSM_wp005.pdf">European one</a>.</dd></div>
+      </dl>
+      <p>They disagree partly because they ask different things. Pick one post and keep it: on the same footing, a 10-point scale gave averages <a href="https://www.warc.com/content/article/jmrs/do-data-characteristics-change-according-to-the-number-of-scale-points-used-an-experiment-using-5-point-7-point-and-10-point-scales/en-gb/87204">0.3 lower</a> than 5 or 7 points did.</p>
+      <p class="ev"><strong>Measured, and disputed.</strong> The raters were mostly students, and each score adds up five questions. We read only abstracts of the simulation, the American survey and the 0.3 result.</p>
+    </div>
+  </div>
+</section>
+
+<section id="extra-marks" class="cobalt">
+  <div class="split">
+    <h2>Past seven, an extra mark mostly buys the feeling of precision</h2>
+    <div class="prose">
+      <p>Ask people in pain to mark a 100 mm line, then ask again a minute later. Half the pairs land within 2 mm; it takes <a href="https://pubmed.ncbi.nlm.nih.gov/11733293/">9 mm to catch 90%</a> of them. The smallest change patients call “a little less” or “a little more” averages <a href="https://pubmed.ncbi.nlm.nih.gov/11719741/">13 mm</a>, so those hundred marks hold about eight steps anyone would notice.</p>
+      <p>In George Miller’s 1956 review of loudness, pitch, saltiness and more, people could reliably sort one quality at a time into <a class="src" href="http://psychclassics.yorku.ca/Miller/"><q>about 6.5 categories</q></a>, ranging from 3 to 15.</p>
+    </div>
+  </div>
+  <div class="bench">
+    <div class="knobs">
+      <div><label for="k">Steps on the scale: <output id="k-out" for="k">11</output></label>
+      <input id="k" type="range" min="2" max="19" value="11"></div>
+      <fieldset class="seg"><legend>How rough is the water?</legend>
+        <label><input type="radio" name="water" value="0.97" checked><span>Pain, a minute apart</span></label>
+        <label><input type="radio" name="water" value="0.59"><span>Life satisfaction, two weeks apart</span></label>
+      </fieldset>
+    </div>
+    <div id="ruler" class="ruler"></div>
+    <p class="read" id="k-say" aria-live="polite"></p>
+    <div class="twin" id="curves"></div>
+  </div>
+  <div class="split row2">
+    <h3>The extra marks are nearly free to tap</h3>
+    <div class="prose">
+      <p>In 1972, students answered 40 questions on paper with 2 to 19 steps. Only four of the longest formats were <a href="https://www.researchgate.net/publication/232548621_Is_there_an_optimal_number_of_alternatives_for_Likert-scale_items_Effects_of_testing_time_and_scale_properties">reliably slower</a>. Online in 2019, 11 points took <a href="https://measuringu.com/3-point-nps/">0.1 to 0.3 seconds</a> longer than 3, too little to be sure of, though 62% preferred the short one as quicker.</p>
+      <p class="ev"><strong>The left chart is our model, not data.</strong> It assumes feelings spread in a bell curve and each answer wobbles by the amount measured for <a href="https://pubmed.ncbi.nlm.nih.gov/11733293/">pain</a> or for <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2597879">life satisfaction</a>. It counts two weeks of real tide as waves, and assumes extra marks don’t make them bigger. How much people differ is our guess.</p>
+      <p class="ev"><strong>The right chart is measured,</strong> 20 students a bar. The online test comes from a survey company.</p>
+    </div>
+  </div>
+</section>
+
+<section id="words" class="white">
+  <div class="split">
+    <h2>Words pin a number down, until you translate them</h2>
+    <div class="prose">
+      <p>You may call a 7 fine and I may call it a disappointment. Jon Krosnick and Stanley Presser report that answers hold steadier <a class="src" href="https://benjaminhirt.myblog.arts.ac.uk/files/2024/01/2009_handbook_krosnick-1.pdf"><q>when all points are labeled with words</q></a> than when only some are.</p>
+      <p>The OECD, which has to compare countries, <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/oecd-guidelines-on-measuring-subjective-well-being-2025-update_b957f42e/9203632a-en.pdf">says the opposite</a>: words at both ends, numbers between, because words are hard to translate. In pain care, patients filled in number scales <a href="https://pubmed.ncbi.nlm.nih.gov/21621130/">more dependably</a> than words or lines in 15 of 19 studies. People who picked the same word often gave quite different numbers.</p>
+      <h3>Even a picture of a ladder puts words in people’s heads</h3>
+      <p>The World Happiness Report asks people to place their life on a ladder from 0 to 10. When 1,581 British adults described what the top meant to them, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10834405/">17.3% of their words</a> were about power or money. Without the ladder that share fell by 6 points; without “top” and “bottom” as well, by 10.</p>
+      <p class="ev"><strong>Measured,</strong> and on labels the advice conflicts.</p>
+    </div>
+  </div>
+  <img class="ladder" src="visuals/ladder.webp" width="619" height="1100" loading="lazy" alt="A wooden step ladder splashed with blue and orange paint.">
+</section>
+
+<section id="close" class="ink">
+  <div class="split">
+    <h2>The time goes into the close calls</h2>
+    <div class="prose">
+      <p>In a Zurich lab, 49 people chose between snacks against the clock. They spent longest on pairs they liked almost equally, where a wrong choice costs least. With a deadline on each choice, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4721081/">80% of them did better</a>.</p>
+      <p>In 2021 a large AI conference sent some papers to two committees. They split on <a href="https://arxiv.org/pdf/2306.03262">23% of them</a>. Asked later, 48% of the members’ answers called it <a class="src" href="https://arxiv.org/pdf/2306.03262"><q>a borderline paper that could have gone either way</q></a>.</p>
+      <p>Two trained readers scoring the same exam essay from 1 to 6 <a href="https://www.ets.org/Media/Research/pdf/RR-00-10.pdf">matched exactly 68%</a> of the time, and within a point 99%.</p>
+    </div>
+  </div>
+  <div class="argue">
+    <img src="visuals/stopwatch.webp" width="703" height="831" loading="lazy" alt="A chrome stopwatch with one orange hand.">
+    <div>
+      <h3>How long is a close call worth?</h3>
+      <label for="cost">A wrong call costs <output id="cost-out" for="cost">1 hour</output> to put right</label>
+      <input id="cost" type="range" min="0" max="8" value="3">
+      <p class="big" id="cost-say" aria-live="polite">Two people can argue for 9 minutes each.</p>
+      <p>After that, toss a coin.</p>
+      <p class="ev"><strong>Our arithmetic,</strong> supposing an argument lifts you from a coin’s 50% to 80% right. The lab choices were small ones, over snacks and dots.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pairs" class="orange">
+  <div class="split">
+    <h2>Comparing two is quicker than scoring each</h2>
+    <div class="prose">
+      <p>How heavy is a pear, in grams? Hard. Which of two is heavier? Easier. In 2014, online workers did seven tasks both ways. <a href="https://arxiv.org/pdf/1406.6618">Comparing was faster</a>, and wrong less often, on all seven.</p>
+    </div>
+  </div>
+  <div class="pears">
+    <img src="visuals/pears.webp" width="1000" height="718" loading="lazy" alt="Two ripe pears of nearly the same size.">
+    <div>
+      <h3 id="race-h">Seconds to finish each task</h3>
+      <p class="key"><span class="k1">Scoring one by one</span> <span class="k2">Comparing pairs</span></p>
+      <dl class="race" id="race" aria-labelledby="race-h"></dl>
+    </div>
+  </div>
+  <div class="split row2">
+    <h3>What a comparison can’t tell you</h3>
+    <div class="prose">
+      <p>It gives an order and no level: the best of five bad meals still wins. And pairs pile up: 20 things make 190. Methods L. L. Thurstone started in the 1920s build a scale from a sample of them.</p>
+      <p class="ev"><strong>Measured.</strong> Median times. For the two tasks with no right answer, “wrong” means people contradicted each other.</p>
+    </div>
+  </div>
+</section>
+
+<section id="average" class="steel">
+  <div class="split">
+    <h2>An average can hide two different towns</h2>
+    <div class="prose">
+      <p>Two made-up towns rate their lives. North averages 6.2 and South 6.0. In South, 45 people in 100 answered 4 or lower. In North, nobody did.</p>
+    </div>
+  </div>
+  <div class="towns" id="towns"></div>
+  <div class="stretch">
+    <label for="bend">Is each step the same size?</label>
+    <input id="bend" type="range" min="-15" max="15" value="0">
+    <p class="read" id="bend-say" aria-live="polite"></p>
+  </div>
+  <div class="split row2">
+    <h3>Economists fought over that slider</h3>
+    <div class="prose">
+      <p>A 7 is more than a 6, but nobody knows how much more. Timothy Bond and Kevin Lang argued that if you may stretch the steps, <a class="src" href="https://aeaweb.org/conference/2017/preliminary/paper/k2ybQyNE"><q>we can never rank groups by average happiness</q></a>.</p>
+      <p>Caspar Kaiser and Maarten Vendrik replied that this needs people to use the scale <a class="src" href="https://docs.iza.org/dp13905.pdf"><q>in a strongly non-linear fashion</q></a>, and evidence suggests they don’t. In German data, flipping the usual results was impossible or implausible for almost everything they checked.</p>
+      <p>Britain’s statistics office publishes the average beside the share of people in each band, because <a class="src" href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingfrequentlyaskedquestions"><q>relying only on average ratings might mask important differences</q></a>.</p>
+      <p class="ev"><strong>Disputed.</strong> We drew the towns so they flip easily.</p>
+    </div>
+  </div>
+</section>
+
+<section id="memory" class="white">
+  <div class="split">
+    <h2>Memory keeps the worst moment and the last one</h2>
+    <div class="prose">
+      <p>In a trial with 682 colonoscopy patients, half got a little extra time at the end with the scope held still, which was uncomfortable but less so than what came before. They remembered the whole thing as <a href="https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/redelmeier_et_al._2003_-_memories_of_colonoscopy.pdf">less unpleasant</a>.</p>
+    </div>
+  </div>
+  <div class="scope" id="scope"></div>
+  <div class="split row2">
+    <h3>Asking about yesterday gets closer</h3>
+    <div class="prose">
+      <p>Daniel Kahneman and colleagues had people <a href="https://pubmed.ncbi.nlm.nih.gov/15576620/">rebuild the previous day</a> episode by episode and rate each one. When 229 women did it twice, two weeks apart, the results <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2597879">agreed at 0.64</a>, where 1 is a perfect match. One question about life overall managed 0.59; one about satisfaction at home, 0.74.</p>
+      <p>One question on life satisfaction gave <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4221492/"><q>virtually identical</q></a> findings to a longer, well-tested set.</p>
+      <p class="ev"><strong>Measured.</strong> The trial was randomised.</p>
+    </div>
+  </div>
+</section>
+
+<section id="goal" class="cobalt">
+  <div class="split">
+    <h2>Once people chase the number, it stops measuring</h2>
+    <div class="prose">
+      <p>The psychologist Donald Campbell put it as a law in 1976: the more an indicator is used to make decisions, <a class="src" href="https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/download/297/292"><q>the more subject it will be to corruption pressures</q></a>. A 2021 study found that people start treating the measure as the thing itself <a href="https://scholarsarchive.byu.edu/facpub/8217">just because it is measured</a>, with no money riding on it.</p>
+      <p>The Net Promoter Score takes a 0 to 10 answer to “How likely are you to recommend us?” and throws most of it away.</p>
+    </div>
+  </div>
+  <div class="nps" role="img" aria-label="On the Net Promoter Score, answers 0 to 6 count as minus one, 7 and 8 as zero, 9 and 10 as plus one.">
+    <div style="--n:7"><p><b>−1</b></p><ol><li>0</li><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></ol></div>
+    <div style="--n:2"><p><b>0</b></p><ol><li>7</li><li>8</li></ol></div>
+    <div style="--n:2"><p><b>+1</b></p><ol><li>9</li><li>10</li></ol></div>
+  </div>
+  <div class="split row2">
+    <h3>The same people, 67 points apart</h3>
+    <div class="prose">
+      <p>A 6 counts the same as a 0. When 103 people rated their phone company both ways, the net score was −19 on 0 to 10 and, on yes, maybe, no, <a href="https://measuringu.com/3-point-nps/">+48</a>.</p>
+      <p>Its inventor called it <a class="src" href="https://d-nb.info/124323461X/34"><q>the one number you need to grow</q></a>. A study of 21 firms <a href="https://research.hub.ku.edu.tr/entities/publication/6c8605c0-154e-4020-bcd9-2e7e3e1f1550/full">couldn’t reproduce</a> its superiority over other measures.</p>
+      <p class="ev"><strong>The growth promise is claimed, and disputed.</strong> A 2021 study found that a version asking all possible customers did <a href="https://d-nb.info/124323461X/34">predict sales growth</a> for seven sportswear brands. We read only the abstracts of the 21-firm study and of the one on treating the measure as the thing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="governments" class="white">
+  <div class="split">
+    <h2>Governments now put a price on one step</h2>
+    <div class="prose">
+      <p>Britain asks people four questions from 0 to 10: how satisfied they are with life, how worthwhile it feels, and how happy and anxious they were yesterday. All four take <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingfrequentlyaskedquestions">about a minute and a half</a>.</p>
+      <p>To the Treasury, raising one person’s life satisfaction by one point for one year counts as <a href="https://assets.publishing.service.gov.uk/media/60fa9169d3bf7f0448719daf/Wellbeing_guidance_for_appraisal_-_supplementary_Green_Book_guidance.pdf">£13,000</a>, range £10,000 to £16,000. A programme that lifts people by 0.2 points is worth £2,600 a year each.</p>
+      <p>To cancel random error, the World Happiness Report pools <a href="https://www.worldhappiness.report/faq/">three years of about 1,000 people</a> per country. Even so, in 2026 only Finland stands clear at the top. <a href="https://www.worldhappiness.report/ed/2026/international-evidence-on-happiness-and-social-media/">Iceland, Denmark and Costa Rica</a> share the next three places. For several countries mid-table, the plausible range covers more than 25 ranks.</p>
+      <p>Pooling can’t fix a tilt. Britons <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingfrequentlyaskedquestions">rate their lives higher</a> to a voice on the phone than to a visitor at the door, so changing how you ask can look like a change in the country.</p>
+      <p class="ev"><strong>Measured and stated by the agencies themselves.</strong> The £13,000 is a judgment, in 2019 prices. The phone effect is small in Britain’s national figures and matters more for local ones.</p>
+    </div>
+  </div>
+  <img class="ballot" src="visuals/ballot.webp" width="900" height="834" loading="lazy" alt="A grey metal ballot box with a blank slip half way into the slot.">
+</section>
+
+<section id="build" class="orange">
+  <h2>Build a small scale of your own</h2>
+  <ol class="recipe">
+    <li><h3>Name the decision, then ask something narrow</h3><p>If no answer would change what you do, skip the scale. “How was dinner?” beats “How are things?” <a href="#memory">Narrow questions held steadier.</a></p></li>
+    <li><h3>Offer five to seven steps</h3><p>Go to ten if people want the room, or to match someone else’s data. <a href="#steps">Then never change it.</a></p></li>
+    <li><h3>Write a phrase and an example for every step</h3><p>Do it before the first rating. <a href="#words">Words help</a> when everyone shares the language. To sort a pile, <a href="#pairs">compare pairs</a> instead.</p></li>
+    <li><h3>Set a time limit for close calls</h3><p>Agree on the tie-break first: a coin when it’s cheap to be wrong, a third person when it isn’t. If each person is right 70% of the time, two out of three are right 78% of the time. <a href="#close">Why it pays.</a></p></li>
+    <li><h3>For a steadier number, ask again</h3><p>If the wobble is random, averaging two answers lifts a 0.59 question to 0.74, and four to 0.85. <a href="#extra-marks">Extra marks don’t.</a></p></li>
+    <li><h3>Show the spread, and keep prizes away from it</h3><p>Put the share of low answers <a href="#average">beside the average</a>. If a bonus hangs on the number, <a href="#goal">expect the number to improve</a>.</p></li>
+  </ol>
+  <p class="ev">The sums in steps 4 and 5 are ours, and assume each person or answer errs independently. Three friends who think alike are closer to one.</p>
+</section>
+
+</main>
+
+<footer class="ink">
+  <h2>Sources and limits</h2>
+  <div class="prose">
+    <p>Sources were opened on 24 December 2026. We read only abstracts of the pain-line studies, the review of pain scales, the day-rebuilding paper and those marked beside a claim. The <a href="docs/research/findings.md">research notes</a> hold the exact words and what we couldn’t confirm.</p>
+    <p>The hand, thermometer, ladder, stopwatch, pears and ballot box were made with AI and show no real object.</p>
+    <p>More explainers at <a href="https://idvork.in/explainers">idvork.in/explainers</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
